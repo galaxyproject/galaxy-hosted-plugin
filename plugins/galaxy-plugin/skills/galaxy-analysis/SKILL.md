@@ -26,8 +26,9 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
 | Intent | Tool |
 | --- | --- |
 | Connected sites | `get_galaxy_connections` |
-| Browse a history | `get_history_contents` |
-| Visible run progress | `get_run_status` |
+| Read a history | `get_history_contents` |
+| Check a run | `get_run_status` |
+| Show the user a history or a run | `show_history` / `show_run_status`, one card per reply |
 | Wait for uploads or outputs | `wait_for_datasets` |
 | Tool-request / workflow details | `get_tool_request_status` / `get_invocations` |
 | Investigate a known job | `get_job_details` |

@@ -4,7 +4,7 @@
 | --- | --- |
 | Public HTTP(S) URL | `upload_file_from_url` |
 | Attached to the chat | Send it from your code environment (below) |
-| On the user's computer | Point to the history card's **Upload a file…** button |
+| On the user's computer | Point to the history card's **Upload files…** button |
 
 Never ask for or use a Galaxy API key; the upload address authorizes the bytes.
 
@@ -36,4 +36,4 @@ If the request cannot reach the Galaxy site, stop and point to the card's Upload
 
 ## A file the user uploaded with the card
 
-When the user refers to a file they just uploaded, use `last_upload` from the card's context if present. Otherwise re-read that history, newest first, and match the file name. Ask if the name matches several datasets or none, and use `wait_for_datasets` until it is ready before running a tool on it.
+When the user refers to a file they just uploaded, use `last_upload` from the card's context if present, or `last_uploads` when they uploaded several at once. Otherwise re-read that history, newest first, and match the file name. Ask if the name matches several datasets or none, and use `wait_for_datasets` until it is ready before running a tool on it.

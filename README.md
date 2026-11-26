@@ -101,7 +101,7 @@ List my connected Galaxy sites and ask me which one to use. Then show my five
 most recent histories there, without creating or changing anything.
 ```
 
-To add data, attach a file to the chat and ask the assistant to upload it, give it a public URL, or use **Upload a file…** on the history card. In Claude, an attached file goes from Claude's code environment straight to Galaxy.
+To add data, attach a file to the chat and ask the assistant to upload it, give it a public URL, or use **Upload files…** on the history card. In Claude, an attached file goes from Claude's code environment straight to Galaxy.
 
 Cards for histories, reports and run status need an app that supports MCP UI; other apps show text and links. Check the source evidence: an assistant's summary is not a substitute for scientific validation.
 
