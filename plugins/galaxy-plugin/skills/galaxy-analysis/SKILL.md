@@ -28,11 +28,24 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
 | Connected sites | `get_galaxy_connections` |
 | Read a history | `get_history_contents` |
 | Check a run | `get_run_status` |
-| Show the user a history or a run | `show_history` / `show_run_status`, one card per reply |
+| Show the user a history or a run | `show_history` / `show_run_status` (see Cards) |
 | Wait for uploads or outputs | `wait_for_datasets` |
 | Tool-request / workflow details | `get_tool_request_status` / `get_invocations` |
 | Investigate a known job | `get_job_details` |
 | Short text / HTML, PDF or longer reports | `get_dataset_text` / `read_dataset_report` |
+
+## Cards
+
+A `show_*` tool puts a card in the chat; every other tool shows nothing. Show a card wherever the user would want to look, without being asked:
+
+| Moment | Card |
+| --- | --- |
+| The user has to choose a history | `show_histories` |
+| A run was accepted and will take more than a moment | `show_run_status`, once for that run |
+| An upload or analysis you ran has finished | `show_history` on that history, in the final reply |
+| The user asks to see a report, table or figure | `show_dataset` |
+
+Never show a card again to refresh it, or while polling. A card is for the user: read results yourself with `get_dataset_text` or `read_dataset_report` before describing them.
 
 ## Capability limits
 
