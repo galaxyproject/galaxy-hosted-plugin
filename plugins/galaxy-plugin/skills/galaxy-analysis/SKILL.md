@@ -36,16 +36,16 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
 
 ## Cards
 
-A `show_*` tool puts a card in the chat; every other tool shows nothing. Show a card wherever the user would want to look, without being asked:
+A `show_*` tool puts a card in the chat; every other tool shows nothing. Show a card wherever the user would want to look, without being asked, as long as the chat does not get crowded:
 
 | Moment | Card |
 | --- | --- |
 | The user has to choose a history | `show_histories` |
+| A run is still going after your first wait, or the user asks how it is going | `show_run_status`, once for that run |
 | A report, table or figure the user asked for is done | `show_dataset`, once for each |
 | An upload or analysis you ran has finished | `show_history` on that history, in the final reply |
-| The user asks how a run is going | `show_run_status`, once for that run |
 
-Never show a card again to refresh it, or while polling. A card is for the user: read results yourself with `get_dataset_text` or `read_dataset_report` before describing them.
+Other results worth seeing can get a `show_dataset` card too. Skip a run card for runs that finish quickly or have already finished. Never show a card again to refresh it, or while polling. A card is for the user: read results yourself with `get_dataset_text` or `read_dataset_report` before describing them.
 
 ## Capability limits
 
