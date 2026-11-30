@@ -41,9 +41,9 @@ A `show_*` tool puts a card in the chat; every other tool shows nothing. Show a 
 | Moment | Card |
 | --- | --- |
 | The user has to choose a history | `show_histories` |
-| A run was accepted and will take more than a moment | `show_run_status`, once for that run |
+| A report, table or figure the user asked for is done | `show_dataset`, once for each |
 | An upload or analysis you ran has finished | `show_history` on that history, in the final reply |
-| The user asks to see a report, table or figure | `show_dataset` |
+| The user asks how a run is going | `show_run_status`, once for that run |
 
 Never show a card again to refresh it, or while polling. A card is for the user: read results yourself with `get_dataset_text` or `read_dataset_report` before describing them.
 
