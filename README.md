@@ -6,26 +6,29 @@ Work with your Galaxy data from an AI assistant: browse histories, upload files,
 
 ## Watch it work
 
-**Install Galaxy, upload a file and run an analysis in Claude** · 1:58
+### Install and run a first analysis
+
+1:58. Install Galaxy in Claude, connect an account, upload a file and run an analysis.
 
 https://github.com/user-attachments/assets/73e3d7d0-0d66-4c52-be39-4d5b3fd44571
 
-<details>
-<summary>More examples</summary>
+### Reproduce a published RNA-seq result
 
-**Reproduce a published RNA-seq result** · 0:59. STAR, featureCounts and DESeq2 on usegalaxy.org recover the paper's top gene.
+0:59. STAR, featureCounts and DESeq2 on usegalaxy.org recover the paper's top gene.
 
 https://github.com/user-attachments/assets/8c0f3c46-779e-4b9b-a1b7-0fd304294b58
 
-**Run a Galaxy Training Network tutorial** · 1:39. Claude trains a skin lesion classifier, spots data leakage and reruns with a corrected split.
+### Run a Galaxy Training Network tutorial
+
+1:39. Claude trains a skin lesion classifier, spots data leakage and reruns with a corrected split.
 
 https://github.com/user-attachments/assets/fa327531-987e-4487-aad4-ad732da583ad
 
-**The same tutorial in the Claude iPhone app** · 1:21
+### Run it from your phone
+
+1:21. The same tutorial in the Claude iPhone app.
 
 https://github.com/user-attachments/assets/9208eb12-6adc-4440-89ca-7dd9fe9db3d3
-
-</details>
 
 ## What you need
 
