@@ -18,15 +18,9 @@ https://github.com/user-attachments/assets/73e3d7d0-0d66-4c52-be39-4d5b3fd44571
 
 https://github.com/user-attachments/assets/8c0f3c46-779e-4b9b-a1b7-0fd304294b58
 
-### Run a Galaxy Training Network tutorial
-
-1:39. Claude trains a skin lesion classifier, spots data leakage and reruns with a corrected split.
-
-https://github.com/user-attachments/assets/fa327531-987e-4487-aad4-ad732da583ad
-
 ### Run it from your phone
 
-1:21. The same tutorial in the Claude iPhone app.
+1:21. Run a Galaxy Training Network tutorial from the Claude iPhone app. Claude trains a skin lesion classifier, spots data leakage and reruns with a corrected split.
 
 https://github.com/user-attachments/assets/9208eb12-6adc-4440-89ca-7dd9fe9db3d3
 
