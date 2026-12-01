@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 424" width="964" height="424" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
   <title id="t">How Galaxy works in your AI app</title>
-  <desc id="d">Install the Galaxy plugin, connect your Galaxy accounts, then work in the chat. Manage connections at any time. Your AI app talks to the Galaxy MCP service, which keeps your keys and calls your Galaxy sites.</desc>
+  <desc id="d">Install the Galaxy plugin, connect your Galaxy accounts, then work in the chat. Manage connections at any time. Your AI app talks to the Galaxy MCP service, which stores your Galaxy keys encrypted and uses them only to call your Galaxy sites. Your AI app never sees the keys.</desc>
   <style>
     .card { fill: #f6f8fa; stroke: #d0d7de; }
     .wide { fill: #ffffff; stroke: #d0d7de; stroke-dasharray: 6 5; }
@@ -66,11 +66,12 @@
   <text class="h" x="126" y="360" text-anchor="middle">Your AI app</text>
 
   <path class="line" d="M238 355 H338" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-  <text class="lbl" x="288" y="345" text-anchor="middle">MCP</text>
+  <text class="lbl" x="288" y="345" text-anchor="middle">MCP, no keys</text>
 
   <rect class="hub" x="340" y="318" width="284" height="74" rx="10"/>
-  <text class="h" x="482" y="350" text-anchor="middle">Galaxy MCP service</text>
-  <text class="m" x="482" y="372" text-anchor="middle">Keeps your keys</text>
+  <text class="h" x="482" y="344" text-anchor="middle">Galaxy MCP service</text>
+  <text class="m" x="482" y="365" text-anchor="middle">Stores your keys encrypted.</text>
+  <text class="m" x="482" y="382" text-anchor="middle">Your AI app never sees them.</text>
 
   <path class="line" d="M626 355 H726" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
   <text class="lbl" x="676" y="345" text-anchor="middle">Galaxy API</text>
