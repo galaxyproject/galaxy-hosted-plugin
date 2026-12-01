@@ -10,25 +10,25 @@ Work with your Galaxy data from an AI assistant. Browse analysis histories, uplo
 
 Add Galaxy from its GitHub marketplace and connect your Galaxy account. Attach a FASTQ file and have Claude send it to Galaxy and run FastQC. Then ask for a yeast RNA-seq comparison, follow the run, and open the volcano plot, heatmap and results table in the conversation.
 
-https://github.com/user-attachments/assets/4ce30b6d-d3ae-4898-bf3c-d5320edbbb74
+https://github.com/user-attachments/assets/73e3d7d0-0d66-4c52-be39-4d5b3fd44571
 
 ### Reproduce a published RNA-seq result · 0:59
 
 Give Claude a *Candida auris* paper and four steps in plain language. It downloads the reads, aligns them with RNA STAR, counts them with featureCounts and runs DESeq2 on usegalaxy.org. SCF1 comes out as the top gene in both contrasts, as the paper reports, and every step lands in one shareable Galaxy history.
 
-https://github.com/user-attachments/assets/e29a2712-30df-4f83-9617-b9e4a80cf258
+https://github.com/user-attachments/assets/8c0f3c46-779e-4b9b-a1b7-0fd304294b58
 
 ### Run a Galaxy Training Network tutorial · 1:39
 
 Ask Claude to run the Image Learner skin lesion tutorial on HAM10000. It trains two models, spots that copies of one lesion leak between train and test, and reruns with images split by lesion: test accuracy drops from 0.90 to 0.70. The full report opens from its card in Galaxy.
 
-https://github.com/user-attachments/assets/3f631b77-4622-4f62-9a5c-121556dd020c
+https://github.com/user-attachments/assets/fa327531-987e-4487-aad4-ad732da583ad
 
 ### The same tutorial in the Claude iPhone app · 1:21
 
 Status cards, report previews, the comparison table and the full Galaxy report, in the Claude app on iPhone.
 
-https://github.com/user-attachments/assets/d4a4c167-3107-42b9-9f01-6f42e01208ef
+https://github.com/user-attachments/assets/9208eb12-6adc-4440-89ca-7dd9fe9db3d3
 
 ## Let an agent install it
 
