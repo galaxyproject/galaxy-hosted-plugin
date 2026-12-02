@@ -20,6 +20,7 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
    - For selection or planning, stop before importing or running. If nothing fits, explain the mismatch without changing the scientific question.
 3. Before submitting, monitoring or diagnosing a run, read [Running and troubleshooting](references/runs.md). Submit once; preserve recovery handles. An uncertain submission must not be blindly repeated.
 4. Before interpreting reports or figures, read [Reading results](references/reports.md). Verify actual output evidence, not just successful execution or a displayed card.
+5. When the plan changes or the analysis ends, use `update_purpose` to rewrite the history's note, and the notes of key datasets, so they say what was found.
 
 ## Tool shortcuts
 
