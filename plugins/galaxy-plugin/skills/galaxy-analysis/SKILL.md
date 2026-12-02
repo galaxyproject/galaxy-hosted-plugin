@@ -14,8 +14,8 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
    - Check input state, datatype, reference build and dataset/collection structure. Preserve sample names, mate pairing and order. Only ready, non-deleted inputs can be used.
    - If required inputs or access are missing, identify the gap; keep plans provisional and create nothing.
 2. Choose only the requested route:
-   - **Inspect data:** browse the existing history; create a history only for a new analysis or requested isolation, with a `purpose` of two to four sentences: the question, the input data and the planned steps.
-   - **Run a tool:** inspect its live schema, version and examples; map datasets as HDA and collections as HDCA. Always give `purpose`, a few words on why, which is saved on every output.
+   - **Inspect data:** browse the existing history; create a history only for a new analysis or requested isolation, with a `purpose`: what it is for, as briefly as makes it clear.
+   - **Run a tool:** inspect its live schema, version and examples; map datasets as HDA and collections as HDCA. Always give `purpose`, why, as briefly as makes it clear; it is saved on every output.
    - **Use a workflow:** check stored/IWC documentation, required tools and input contracts. Reuse an equivalent stored workflow or import the chosen revision only when execution is requested; map inputs by label and type.
    - For selection or planning, stop before importing or running. If nothing fits, explain the mismatch without changing the scientific question.
 3. Before submitting, monitoring or diagnosing a run, read [Running and troubleshooting](references/runs.md). Submit once; preserve recovery handles. An uncertain submission must not be blindly repeated.
