@@ -20,7 +20,7 @@ Then open `/mcp` and authorize Galaxy.
 
 ## Grok Build
 
-Install with `grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-plugin'` and review the trust prompt. The package includes Galaxy Analysis and one Galaxy connection; do not add a duplicate MCP server. Open `/mcps` in Grok Build to authorize Galaxy, then ask for a read-only connection check. See the [Grok setup guide](https://github.com/goeckslab/galaxy-plugin/blob/main/docs/grok.md) for the full instructions and the separate Grok.com web route.
+Install with `grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-grok'` and review the trust prompt. The package includes Galaxy Analysis and one Galaxy connection; do not add a duplicate MCP server. Open `/mcps` in Grok Build to authorize Galaxy, then ask for a read-only connection check. See the [Grok setup guide](https://github.com/goeckslab/galaxy-plugin/blob/main/docs/grok.md) for the full instructions and the separate Grok.com web route.
 
 ## What the plugin runs and sends
 

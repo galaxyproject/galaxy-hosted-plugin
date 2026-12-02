@@ -11,7 +11,7 @@ You need [Grok Build](https://docs.x.ai/build/overview) and a browser on the sam
 1. In a terminal, install directly from GitHub:
 
    ```sh
-   grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-plugin'
+   grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-grok'
    ```
 
    Review and accept the plugin trust prompt. This route does not require an xAI marketplace listing.

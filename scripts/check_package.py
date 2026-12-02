@@ -9,11 +9,12 @@ from pathlib import Path
 NAME = "galaxy-plugin"
 AUTHOR = "Galaxy Project from Penn State University, Johns Hopkins University, Moffitt Cancer Center, and Cleveland Clinic"
 PLUGIN = f"plugins/{NAME}"
+GROK = "plugins/galaxy-grok"
+SKILL = "skills/galaxy-analysis"
 FILES = {
     "README.md", ".gitignore", ".github/workflows/check.yml",
     ".agents/plugins/marketplace.json", ".claude-plugin/marketplace.json",
     "scripts/check_package.py", "docs/grok.md", "docs/how-it-works.svg",
-    f"{PLUGIN}/.grok-plugin/plugin.json", f"{PLUGIN}/.grok-plugin/mcp.json",
     f"{PLUGIN}/.codex-plugin/plugin.json", f"{PLUGIN}/.claude-plugin/plugin.json",
     f"{PLUGIN}/.codex-plugin/mcp.json", f"{PLUGIN}/skills/galaxy-analysis/SKILL.md",
     f"{PLUGIN}/README.md", f"{PLUGIN}/LICENSE",
@@ -23,6 +24,10 @@ FILES = {
     f"{PLUGIN}/skills/galaxy-analysis/references/uploads.md",
     f"{PLUGIN}/assets/README.md", f"{PLUGIN}/assets/galaxy-directory.png",
     f"{PLUGIN}/assets/galaxy-logo.png",
+    f"{GROK}/.grok-plugin/plugin.json", f"{GROK}/.grok-plugin/mcp.json",
+    f"{GROK}/README.md", f"{GROK}/LICENSE", f"{GROK}/{SKILL}/SKILL.md",
+    f"{GROK}/{SKILL}/references/runs.md", f"{GROK}/{SKILL}/references/reports.md",
+    f"{GROK}/{SKILL}/references/uploads.md",
 }
 CODEX_MCP = {"mcpServers": {"galaxy": {
     "type": "http", "url": "https://mcp.galaxyproject.org/mcp",
@@ -52,10 +57,10 @@ def validate(files):
     codex = read(f"{PLUGIN}/.codex-plugin/plugin.json")
     claude = read(f"{PLUGIN}/.claude-plugin/plugin.json")
     assert codex["name"] == claude["name"] == NAME
-    grok = read(f"{PLUGIN}/.grok-plugin/plugin.json")
+    grok = read(f"{GROK}/.grok-plugin/plugin.json")
     assert grok["name"] == NAME and grok["version"] == codex["version"]
     assert grok["skills"] == "./skills/" and grok["mcpServers"] == "./.grok-plugin/mcp.json"
-    grok_server = read(f"{PLUGIN}/.grok-plugin/mcp.json")["mcpServers"]["galaxy"]
+    grok_server = read(f"{GROK}/.grok-plugin/mcp.json")["mcpServers"]["galaxy"]
     assert grok_server == {
         "type": "http", "url": "https://mcp.galaxyproject.org/mcp",
         "oauth": {"clientId": "galaxy-grok-build", "callbackPort": 3120},
@@ -63,6 +68,10 @@ def validate(files):
     assert grok["author"] == codex["author"] == {"name": AUTHOR} and grok["license"] == "MIT"
     assert claude["author"] == {"name": AUTHOR, "url": "https://galaxyproject.org"}
     assert "apps" not in grok and "hooks" not in grok, "No private mappings or lifecycle hooks"
+    shared = {name[len(PLUGIN):] for name in files if name.startswith(f"{PLUGIN}/{SKILL}/") and "/agents/" not in name}
+    assert shared | {"/LICENSE"} == {name[len(GROK):] for name in files if name.startswith(GROK) and "/.grok-plugin/" not in name and not name.endswith("/README.md")}
+    for name in shared | {"/LICENSE"}:
+        assert files[GROK + name] == files[PLUGIN + name], f"Grok copy differs: {name}"
     assert codex["version"] == claude["version"]
     assert "apps" not in codex and "apps" not in claude, "No private app mapping"
     assert codex["skills"] == "./skills/"
