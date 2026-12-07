@@ -66,7 +66,7 @@ def validate(files):
         "oauth": {"clientId": "galaxy-grok-build", "callbackPort": 3120},
     }, "Grok native HTTP endpoint or OAuth identity changed"
     assert grok["author"] == codex["author"] == {"name": AUTHOR} and grok["license"] == "MIT"
-    assert claude["author"] == {"name": AUTHOR, "url": "https://galaxyproject.org"}
+    assert claude["author"] == {"name": "Galaxy Project", "url": "https://mcp.galaxyproject.org"}
     assert "apps" not in grok and "hooks" not in grok, "No private mappings or lifecycle hooks"
     shared = {name[len(PLUGIN):] for name in files if name.startswith(f"{PLUGIN}/{SKILL}/") and "/agents/" not in name}
     assert shared | {"/LICENSE"} == {name[len(GROK):] for name in files if name.startswith(GROK) and "/.grok-plugin/" not in name and not name.endswith("/README.md")}
@@ -80,7 +80,7 @@ def validate(files):
     assert claude["license"] == "MIT"
     assert claude["icon"] == "./assets/galaxy-directory.png"
     for field, url in {
-        "documentationUrl": "https://github.com/goeckslab/galaxy-plugin#install",
+        "documentationUrl": "https://github.com/galaxyproject/galaxy-hosted-plugin#install",
         "supportUrl": "https://mcp.galaxyproject.org/support",
         "privacyPolicyUrl": "https://mcp.galaxyproject.org/privacy",
         "termsOfServiceUrl": "https://mcp.galaxyproject.org/terms",
