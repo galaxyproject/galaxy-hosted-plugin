@@ -36,7 +36,7 @@ The plugin adds the Galaxy tools and the `galaxy-analysis` skill. The service is
 ### Claude chat — Web or Desktop
 
 1. In the left sidebar of [claude.ai](https://claude.ai) or Claude Desktop, click **Customize**, then **Plugins → Add → Add marketplace**.
-2. Enter `goeckslab/galaxy-plugin`, click **Sync**, then **Add** next to **Galaxy**.
+2. Enter `galaxyproject/galaxy-hosted-plugin`, click **Sync**, then **Add** next to **Galaxy**.
 3. In the plugin's **Connectors** tab, connect Galaxy and [sign in](#connect-your-galaxy-account).
 
 On a Team or Enterprise plan, an owner may need to allow the connector first.
@@ -44,7 +44,7 @@ On a Team or Enterprise plan, an owner may need to allow the connector first.
 ### Claude Code
 
 ```text
-/plugin marketplace add goeckslab/galaxy-plugin
+/plugin marketplace add galaxyproject/galaxy-hosted-plugin
 /plugin install galaxy-plugin@galaxy-plugins
 ```
 
@@ -53,7 +53,7 @@ Then run `/mcp` to [sign in](#connect-your-galaxy-account).
 ### Codex
 
 ```sh
-codex plugin marketplace add goeckslab/galaxy-plugin
+codex plugin marketplace add galaxyproject/galaxy-hosted-plugin
 codex plugin add galaxy-plugin@galaxy-plugins
 ```
 
@@ -80,7 +80,7 @@ Follow the [Grok guide](docs/grok.md).
 Give this prompt to an agent that can operate your browser and apps, such as Claude in Chrome. Replace the target app:
 
 ```text
-Install Galaxy from https://github.com/goeckslab/galaxy-plugin in <target app,
+Install Galaxy from https://github.com/galaxyproject/galaxy-hosted-plugin in <target app,
 such as Claude chat, Claude Code, Codex, ChatGPT Web or Grok Build>. Follow the
 repository's setup instructions for that app, using computer use to click through
 its settings. Install both the Galaxy tools and the bundled galaxy-analysis skill
@@ -90,7 +90,7 @@ in, enter my API key and approve access myself; never type a key or password for
 If my client cannot make both available, explain the limitation; do not silently
 substitute tools-only access.
 If you run into any problems, submit a GitHub issue at
-https://github.com/goeckslab/galaxy-plugin/issues with the app/version, steps
+https://github.com/galaxyproject/galaxy-hosted-plugin/issues with the app/version, steps
 tried, and error. Never include API keys, OAuth tokens, passwords, private
 data, or chat content in the issue.
 ```
@@ -125,6 +125,6 @@ To add data, attach a file and ask the assistant to upload it, or use **Upload f
 
 ## Support
 
-Open a [GitHub issue](https://github.com/goeckslab/galaxy-plugin/issues) for bugs, installation help or site requests; leave out credentials and private data. For privacy or account concerns, use the [private contact form](https://mcp.galaxyproject.org/support#private-contact).
+Open a [GitHub issue](https://github.com/galaxyproject/galaxy-hosted-plugin/issues) for bugs, installation help or site requests; leave out credentials and private data. For privacy or account concerns, use the [private contact form](https://mcp.galaxyproject.org/support#private-contact).
 
 Published by the Galaxy Project from Penn State University, Johns Hopkins University, Moffitt Cancer Center, and Cleveland Clinic; maintained by Goecks Lab. See the Galaxy logo's [attribution and usage conditions](plugins/galaxy-plugin/assets/README.md).

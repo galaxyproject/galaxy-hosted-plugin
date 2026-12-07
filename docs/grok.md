@@ -11,7 +11,7 @@ You need [Grok Build](https://docs.x.ai/build/overview) and a browser on the sam
 1. In a terminal, install directly from GitHub:
 
    ```sh
-   grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-grok'
+   grok plugin install 'galaxyproject/galaxy-hosted-plugin#plugins/galaxy-grok'
    ```
 
    Review and accept the plugin trust prompt. This route does not require an xAI marketplace listing.
@@ -85,4 +85,4 @@ in a compact table and link the original report. Do not run a new analysis.
 - **No cards:** use text, tables and original Galaxy links. Client UI support is separate from tool connectivity.
 - **Remove access:** ask your connected assistant to manage or disconnect your Galaxy connections. Galaxy provides a private five-minute management link. To disable a key immediately, revoke it on that Galaxy site; removing a connector or plugin alone may not revoke authorization.
 
-For installation problems, open a [GitHub issue](https://github.com/goeckslab/galaxy-plugin/issues) with the client/version, steps and a redacted error. Do not include credentials or private data. For account or privacy concerns, use the [private support contact](https://mcp.galaxyproject.org/support#private-contact).
+For installation problems, open a [GitHub issue](https://github.com/galaxyproject/galaxy-hosted-plugin/issues) with the client/version, steps and a redacted error. Do not include credentials or private data. For account or privacy concerns, use the [private support contact](https://mcp.galaxyproject.org/support#private-contact).

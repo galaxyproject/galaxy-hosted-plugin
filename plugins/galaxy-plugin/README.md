@@ -13,14 +13,14 @@ To remove a site, rotate a key or disconnect later, ask Claude in ordinary langu
 ## Claude Code
 
 ```text
-/plugin install galaxy-plugin --marketplace goeckslab/galaxy-plugin
+/plugin install galaxy-plugin --marketplace galaxyproject/galaxy-hosted-plugin
 ```
 
 Then open `/mcp` and authorize Galaxy.
 
 ## Grok Build
 
-Install with `grok plugin install 'goeckslab/galaxy-plugin#plugins/galaxy-grok'` and review the trust prompt. The package includes Galaxy Analysis and one Galaxy connection; do not add a duplicate MCP server. Open `/mcps` in Grok Build to authorize Galaxy, then ask for a read-only connection check. See the [Grok setup guide](https://github.com/goeckslab/galaxy-plugin/blob/main/docs/grok.md) for the full instructions and the separate Grok.com web route.
+Install with `grok plugin install 'galaxyproject/galaxy-hosted-plugin#plugins/galaxy-grok'` and review the trust prompt. The package includes Galaxy Analysis and one Galaxy connection; do not add a duplicate MCP server. Open `/mcps` in Grok Build to authorize Galaxy, then ask for a read-only connection check. See the [Grok setup guide](https://github.com/galaxyproject/galaxy-hosted-plugin/blob/main/docs/grok.md) for the full instructions and the separate Grok.com web route.
 
 ## What the plugin runs and sends
 

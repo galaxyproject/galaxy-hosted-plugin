@@ -8,7 +8,7 @@
     "url": "https://mcp.galaxyproject.org"
   },
   "homepage": "https://galaxyproject.org",
-  "repository": "https://github.com/goeckslab/galaxy-plugin",
+  "repository": "https://github.com/galaxyproject/galaxy-hosted-plugin",
   "license": "MIT",
   "keywords": [
     "galaxy",
@@ -25,7 +25,7 @@
     "reproducibility"
   ],
   "icon": "./assets/galaxy-directory.png",
-  "documentationUrl": "https://github.com/goeckslab/galaxy-plugin#install",
+  "documentationUrl": "https://github.com/galaxyproject/galaxy-hosted-plugin#install",
   "supportUrl": "https://mcp.galaxyproject.org/support",
   "privacyPolicyUrl": "https://mcp.galaxyproject.org/privacy",
   "termsOfServiceUrl": "https://mcp.galaxyproject.org/terms",

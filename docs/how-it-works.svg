@@ -34,7 +34,7 @@
   <circle class="badge" cx="46" cy="48" r="14"/>
   <text class="num" x="46" y="53" text-anchor="middle">1</text>
   <text class="h" x="70" y="54">Install the Galaxy plugin</text>
-  <text class="b"><tspan x="36" y="88">Add it from the GitHub marketplace</tspan><tspan x="36" dy="20">goeckslab/galaxy-plugin in Claude,</tspan><tspan x="36" dy="20">Codex or Grok.</tspan></text>
+  <text class="b"><tspan x="36" y="88">Add it from the GitHub marketplace</tspan><tspan x="36" dy="20">galaxyproject/galaxy-hosted-plugin</tspan><tspan x="36" dy="20">in Claude, Codex or Grok.</tspan></text>
   <text class="m" x="36" y="152">ChatGPT: add the connection and skill.</text>
 
   <path class="line" d="M302 91 H338" marker-end="url(#arrow)"/>
