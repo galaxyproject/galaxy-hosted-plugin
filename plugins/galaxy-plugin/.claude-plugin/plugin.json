@@ -5,7 +5,7 @@
   "description": "Explore Galaxy histories, run analyses, inspect results, and manage authorized sites from Claude chat or Claude Code.",
   "author": {
     "name": "Galaxy Project from Penn State University, Johns Hopkins University, Moffitt Cancer Center, and Cleveland Clinic",
-    "url": "https://galaxyproject.org"
+    "url": "https://mcp.galaxyproject.org"
   },
   "homepage": "https://galaxyproject.org",
   "repository": "https://github.com/goeckslab/galaxy-plugin",
