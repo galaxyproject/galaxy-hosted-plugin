@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 NAME = "galaxy-plugin"
-AUTHOR = "Galaxy Project from Penn State University, Johns Hopkins University, Moffitt Cancer Center, and Cleveland Clinic"
+AUTHOR = "Galaxy Project"
 PLUGIN = f"plugins/{NAME}"
 GROK = "plugins/galaxy-grok"
 SKILL = "skills/galaxy-analysis"
@@ -66,7 +66,7 @@ def validate(files):
         "oauth": {"clientId": "galaxy-grok-build", "callbackPort": 3120},
     }, "Grok native HTTP endpoint or OAuth identity changed"
     assert grok["author"] == codex["author"] == {"name": AUTHOR} and grok["license"] == "MIT"
-    assert claude["author"] == {"name": "Galaxy Project", "url": "https://mcp.galaxyproject.org"}
+    assert claude["author"] == {"name": AUTHOR, "url": "https://mcp.galaxyproject.org"}
     assert "apps" not in grok and "hooks" not in grok, "No private mappings or lifecycle hooks"
     shared = {name[len(PLUGIN):] for name in files if name.startswith(f"{PLUGIN}/{SKILL}/") and "/agents/" not in name}
     assert shared | {"/LICENSE"} == {name[len(GROK):] for name in files if name.startswith(GROK) and "/.grok-plugin/" not in name and not name.endswith("/README.md")}
