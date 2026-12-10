@@ -50,7 +50,7 @@ Other results worth seeing can get a `show_dataset` card too. Skip a run card fo
 
 ## Capability limits
 
-Before adding data, read [Uploading files](references/uploads.md), then re-read the history before using the file. `create_collection` groups datasets already in a history into a list, paired or list:paired collection. It cannot export files to a local path or delete histories; offer Galaxy's web interface for those operations. Arbitrary scripts and user-defined tools are not supported.
+Before adding data, read [Uploading files](references/uploads.md), then re-read the history before using the file. `create_collection` groups datasets already in a history into a list, paired or list:paired collection. It cannot export files to a local path or delete histories; offer Galaxy's web interface for those operations. When no installed tool does the job, a user-defined tool can, where the Galaxy allows them for the account: confirm with the user before `create_user_tool`, then use `run_user_tool`.
 
 ## Answer the user
 
