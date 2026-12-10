@@ -1,6 +1,6 @@
 # Galaxy in Grok
 
-Choose **Grok Build** for the plugin bundle, including the Galaxy Analysis skill, or **Grok.com** for a connection in the web chat. Both connect to the same hosted Galaxy MCP service. You do not need to deploy a server or have an AWS account.
+Choose **Grok Build** for the plugin bundle, including the Galaxy Analysis skill, or **Grok.com** for a connection in the web chat. Both connect to the same hosted Galaxy MCP service. You do not need to deploy a server.
 
 ## Grok Build: install the plugin
 
@@ -28,7 +28,7 @@ You need [Grok Build](https://docs.x.ai/build/overview) and a browser on the sam
 
 The authorization page identifies **Grok Build**, with a separate OAuth client identity from the other CLI clients. Complete the browser authorization before checking the connection. If you cancel or let authorization expire, retry the authentication action from `/mcps`; reaching the consent page alone does not mean Galaxy is connected.
 
-The return address may be `127.0.0.1`: this is the OAuth callback to Grok Build on your own computer, not the address of the Galaxy MCP service. Keep Grok Build running while you authorize it. The MCP service remains on AWS.
+The return address may be `127.0.0.1`: this is the OAuth callback to Grok Build on your own computer, not the address of the Galaxy MCP service. Keep Grok Build running while you authorize it.
 
 Grok Build is a terminal agent. Use text, tables and Galaxy source links there; this installation does not promise ChatGPT-style interactive cards. For updates, run `grok plugin update galaxy-plugin`, review the changes, and restart your session.
 
@@ -57,7 +57,7 @@ See [Grok's custom MCP connector guide](https://docs.x.ai/grok/connectors).
 
 1. Sign in to the Galaxy site you want to use. Open **User → Preferences → Manage API key** and reuse your existing key, or create one if you do not have one.
 2. Check that the authorization page is on `https://mcp.galaxyproject.org` before entering a key. Select your Galaxy sites and enter your own key for each selected site.
-3. Review the requested access and retention terms, then approve. A key can allow access to your account's data and analysis operations; keep normal tool confirmations enabled. Do not use clinical or identifiable patient data in this preview.
+3. Review the requested access and retention terms, then approve. A key can allow access to your account's data and analysis operations; keep normal tool confirmations enabled. Do not use clinical or other regulated data.
 
 Never put keys, OAuth tokens or passwords in chat, an MCP URL, a repository, screenshots or a public issue. Each site requires its own key; connecting several sites does not transfer data between them. Selected data and report content can be returned to Grok. Read the [service privacy notice](https://mcp.galaxyproject.org/privacy).
 
