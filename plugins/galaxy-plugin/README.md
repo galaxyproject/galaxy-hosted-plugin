@@ -13,7 +13,8 @@ To remove a site, rotate a key or disconnect later, ask Claude in ordinary langu
 ## Claude Code
 
 ```text
-/plugin install galaxy-plugin --marketplace galaxyproject/galaxy-hosted-plugin
+/plugin marketplace add galaxyproject/galaxy-hosted-plugin
+/plugin install galaxy-plugin@galaxy-plugins
 ```
 
 Then open `/mcp` and authorize Galaxy.
