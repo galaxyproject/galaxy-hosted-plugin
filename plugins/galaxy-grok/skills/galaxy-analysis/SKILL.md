@@ -28,12 +28,12 @@ Use the connected Galaxy site's live catalog and tool schemas, not remembered id
 | --- | --- |
 | Connected sites | `get_galaxy_connections` |
 | Read a history | `get_history_contents` |
-| Check a run | `get_run_status` |
+| Check a run and find its outputs | `get_run_status` |
 | Show the user a history or a run | `show_history` / `show_run_status` (see Cards) |
 | Wait for uploads or outputs | `wait_for_datasets` |
-| Tool-request / workflow details | `get_tool_request_status` / `get_invocations` |
+| Workflow details | `get_invocations` |
 | Investigate a known job | `get_job_details` |
-| Short text / HTML, PDF or longer reports | `get_dataset_text` / `read_dataset_report` |
+| Read a result: text, tables, HTML, PDF or images | `read_dataset_report` |
 
 ## Cards
 

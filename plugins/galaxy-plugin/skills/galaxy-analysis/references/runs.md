@@ -2,7 +2,7 @@
 
 ## Submission and progress
 
-- `run_tool` accepts a request, not a completed analysis. Retain its handle for `get_tool_request_status`; use the invocation handle with `get_invocations` for workflows. Scheduling alone is not completed execution.
+- `run_tool` accepts a request, not a completed analysis. Retain its handle (`toolRequestId`) and pass it as `runId` to `get_run_status`, which also lists the outputs; use the invocation handle the same way for workflows. Scheduling alone is not completed execution.
 - Check a run with `get_run_status` and the other data-only status tools, which show nothing. If a run is still going after your first `wait_for_datasets`, or the user asks how it is going, call `show_run_status` once for that run so the user can follow it: its card refreshes while visible and pauses after a failed check. Skip it for runs that finish quickly or have already finished.
 - For requested execution, keep going in the same turn. After starting uploads or jobs, call `wait_for_datasets` while `done` is false, then start the next step as soon as its inputs are ready. Do not ask the user to watch progress. Stop only for a decision, a failure, or after about 30 minutes of waiting; then say what is still running and that the user can reply "continue".
 - For status-only requests, report the existing run. Invocation lookup requires its handle; the service cannot find invocations from a history alone.
